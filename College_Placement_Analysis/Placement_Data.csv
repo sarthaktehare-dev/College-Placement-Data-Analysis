@@ -1,0 +1,254 @@
+student_id,gender,ssc_p,hsc_p,hsc_s,degree_p,degree_t,workex,etest_p,specialisation,mba_p,status,salary
+STU0001,F,71.06,74.03,Science,78.5,Commerce,No,87.23,Marketing & Finance,57.99,Placed,230032.0
+STU0002,M,54.42,66.85,Science,60.84,Engineering,No,91.33,Marketing & Finance,76.79,Not Placed,
+STU0003,F,57.33,74.99,,54.12,Engineering,No,85.09,Marketing & HR,61.28,Placed,263905.0
+STU0004,F,93.29,66.6,Science,69.79,Engineering,Yes,66.57,Marketing & Finance,72.31,Not Placed,
+STU0005,M,59.13,80.29,Science,76.45,Commerce,No,72.59,Marketing & Finance,65.48,Placed,328517.0
+STU0006,F,61.03,49.85,Commerce,83.38,Engineering,No,77.97,Marketing & HR,,Not Placed,
+STU0007,F,90.37,66.31,Commerce,73.13,Management,Yes,69.58,Marketing & HR,52.35,Placed,223070.0
+STU0008,F,99.0,48.1,Commerce,66.03,Commerce,No,69.7,Marketing & Finance,63.8,Placed,267876.0
+STU0009,M,60.28,53.55,Science,61.85,Engineering,No,78.71,Marketing & Finance,54.08,Not Placed,
+STU0010,M,68.32,85.0,Commerce,69.09,Management,Yes,67.23,Marketing & HR,71.77,Placed,270092.0
+STU0011,M,75.42,79.85,Science,66.61,Engineering,No,58.52,Marketing & HR,75.62,Placed,238601.0
+STU0012,F,89.29,62.09,Science,60.88,Engineering,No,62.61,Marketing & HR,59.42,Placed,211250.0
+STU0013,F,62.13,53.47,Science,85.39,Management,No,76.24,Marketing & Finance,67.11,Placed,272529.0
+STU0014,F,69.55,40.0,Science,83.28,Commerce,No,68.04,Marketing & Finance,59.92,Placed,357427.0
+STU0015,M,79.77,64.02,Science,78.09,Engineering,Yes,72.42,Marketing & Finance,60.6,Placed,249971.0
+STU0016,M,76.35,96.62,Science,61.63,Management,No,76.71,Marketing & HR,70.42,Not Placed,
+STU0017,M,68.24,74.78,Commerce,75.84,Engineering,No,63.13,Marketing & Finance,64.73,Placed,213032.0
+STU0018,M,70.66,63.84,Science,74.12,Management,Yes,77.83,Marketing & Finance,77.18,Placed,247144.0
+STU0019,F,58.25,75.12,Science,72.54,Management,No,72.92,Marketing & HR,61.62,Placed,344834.0
+STU0020,F,69.62,52.83,Science,79.0,Management,No,51.95,Marketing & HR,72.0,Not Placed,
+STU0021,F,69.34,66.73,Science,74.08,Management,Yes,86.75,Marketing & HR,65.68,Placed,288904.0
+STU0022,M,74.32,71.09,Science,74.92,Engineering,No,61.49,Marketing & Finance,70.57,Placed,262945.0
+STU0023,F,66.45,69.05,Science,74.1,Management,No,46.48,Marketing & Finance,61.87,Not Placed,
+STU0024,F,76.72,78.7,Science,71.73,Management,No,54.41,Marketing & Finance,64.65,Placed,239916.0
+STU0025,F,82.13,73.79,Commerce,54.73,Management,No,54.73,Marketing & Finance,64.19,Not Placed,
+STU0026,M,73.55,77.35,Arts,69.67,Engineering,No,68.68,Marketing & Finance,59.15,Placed,220110.0
+STU0027,M,75.52,62.43,Science,64.55,Engineering,No,64.44,Marketing & Finance,69.63,Placed,245511.0
+STU0028,M,72.53,79.88,Commerce,58.76,Engineering,Yes,63.62,Marketing & HR,69.55,Placed,396134.0
+STU0029,M,72.0,87.92,Commerce,82.45,Engineering,Yes,76.06,Marketing & HR,69.15,Placed,375075.0
+STU0030,F,64.78,59.33,Arts,82.83,Engineering,No,72.42,Marketing & HR,75.76,Placed,237754.0
+STU0031,F,75.16,60.24,Science,79.87,Engineering,Yes,72.11,Marketing & Finance,75.15,Placed,337473.0
+STU0032,F,71.03,84.69,Commerce,71.04,Management,No,73.33,Marketing & Finance,62.38,Placed,228516.0
+STU0033,M,92.93,67.9,Commerce,79.81,Engineering,Yes,76.01,Marketing & Finance,67.61,Placed,230097.0
+STU0034,M,87.73,85.44,Commerce,69.1,Commerce,No,40.6,Marketing & Finance,60.63,Placed,295338.0
+STU0035,M,75.86,65.13,Science,70.62,Management,No,63.26,Marketing & Finance,65.16,Placed,313229.0
+STU0036,M,64.37,86.01,Science,60.25,Management,No,39.66,Marketing & Finance,60.8,Placed,288144.0
+STU0037,M,60.88,71.45,Science,72.18,Engineering,No,68.47,Marketing & HR,76.34,Placed,243630.0
+STU0038,M,83.91,72.84,Science,69.48,Engineering,Yes,67.94,Marketing & Finance,67.55,Placed,289600.0
+STU0039,M,74.63,87.21,,58.58,Management,No,81.59,Marketing & HR,63.47,Not Placed,
+STU0040,F,76.8,66.02,Science,68.59,Science,No,83.44,Marketing & Finance,73.36,Placed,302018.0
+STU0041,M,54.55,59.65,Science,68.36,Engineering,No,70.64,Marketing & Finance,49.81,Not Placed,
+STU0042,F,81.27,65.07,Science,83.38,Management,Yes,,Marketing & Finance,50.9,Placed,324334.0
+STU0043,F,76.54,74.98,Commerce,76.15,Management,No,74.31,Marketing & Finance,70.57,Not Placed,
+STU0044,M,60.9,52.78,Science,69.09,Management,No,61.14,Marketing & Finance,65.42,Not Placed,
+STU0045,F,67.28,77.01,Science,70.99,Engineering,No,67.98,Marketing & HR,66.75,Placed,245768.0
+STU0046,F,74.64,64.07,Commerce,69.35,Engineering,No,80.82,Marketing & Finance,55.72,Not Placed,
+STU0047,M,72.52,82.63,Commerce,67.38,Engineering,Yes,60.75,Marketing & Finance,64.84,Not Placed,
+STU0048,M,69.08,43.66,Arts,60.34,Science,Yes,78.47,Marketing & HR,79.02,Placed,220759.0
+STU0049,F,70.97,61.35,Commerce,67.79,Engineering,Yes,76.81,Marketing & Finance,70.77,Not Placed,
+STU0050,M,69.48,51.45,Commerce,63.03,Engineering,No,55.59,Marketing & HR,66.19,Placed,255867.0
+STU0051,M,73.53,60.91,Science,59.0,Science,Yes,80.66,Marketing & Finance,61.93,Not Placed,
+STU0052,M,86.71,72.72,Science,73.09,Engineering,No,77.08,Marketing & HR,62.24,Placed,318022.0
+STU0053,F,46.33,68.03,Science,72.13,Engineering,Yes,69.33,Marketing & Finance,50.1,Placed,246224.0
+STU0054,F,69.63,67.21,Science,54.71,Engineering,No,58.09,Marketing & Finance,66.8,Placed,273124.0
+STU0055,F,73.77,68.25,Arts,68.02,Engineering,Yes,56.83,Marketing & HR,70.92,Placed,305711.0
+STU0056,F,74.96,72.24,Science,76.97,Engineering,No,61.01,Marketing & HR,53.97,Placed,299484.0
+STU0057,M,68.28,58.91,Science,77.47,Engineering,No,75.05,Marketing & Finance,60.37,Placed,311734.0
+STU0058,M,54.43,77.78,Science,77.21,Management,No,55.58,Marketing & HR,56.9,Placed,232249.0
+STU0059,M,75.28,77.29,Science,69.31,Management,No,73.69,Marketing & Finance,58.24,Placed,191776.0
+STU0060,M,89.27,74.24,Science,62.24,Engineering,No,51.86,Marketing & Finance,65.37,Not Placed,
+STU0061,F,56.66,76.12,Science,60.33,Management,No,65.35,Marketing & Finance,50.41,Not Placed,
+STU0062,M,80.64,73.26,Arts,71.76,Engineering,No,69.43,Marketing & HR,69.3,Placed,240819.0
+STU0063,M,68.71,92.39,Science,72.03,Science,Yes,99.79,Marketing & Finance,70.28,Placed,353743.0
+STU0064,F,71.39,69.04,Commerce,79.3,Engineering,No,50.09,Marketing & HR,63.24,Placed,238520.0
+STU0065,F,61.47,66.62,Commerce,77.8,Management,No,87.14,Marketing & Finance,47.64,Not Placed,
+STU0066,M,68.66,61.71,Science,67.94,Engineering,Yes,69.95,Marketing & HR,58.03,Placed,265392.0
+STU0067,M,85.0,58.65,Science,59.05,Management,No,73.35,Marketing & HR,73.63,Placed,180000.0
+STU0068,M,77.83,56.31,Commerce,66.45,Engineering,Yes,69.54,Marketing & Finance,45.55,Not Placed,
+STU0069,M,89.32,60.22,Science,70.74,Management,Yes,73.78,Marketing & Finance,62.57,Not Placed,
+STU0070,M,83.77,69.22,Commerce,67.38,Engineering,No,66.0,Marketing & Finance,56.74,Placed,338211.0
+STU0071,M,76.39,73.68,Science,64.38,Commerce,Yes,,Marketing & HR,70.63,Placed,338204.0
+STU0072,M,89.44,70.56,Commerce,71.02,Engineering,No,62.07,Marketing & Finance,60.27,Placed,295495.0
+STU0073,F,76.39,61.58,Commerce,64.97,Management,No,82.72,Marketing & Finance,67.83,Not Placed,
+STU0074,M,80.28,79.9,Science,63.98,Commerce,No,59.62,Marketing & Finance,68.96,Placed,296959.0
+STU0075,M,69.03,78.13,Science,71.49,Science,No,67.22,Marketing & HR,77.85,Placed,289542.0
+STU0076,M,72.67,68.24,Arts,65.78,Engineering,No,54.06,Marketing & Finance,63.58,Not Placed,
+STU0077,M,65.03,62.82,Science,70.95,Engineering,No,73.92,Marketing & Finance,67.63,Placed,255124.0
+STU0078,F,81.9,76.03,Science,71.19,Engineering,No,86.79,Marketing & HR,54.6,Placed,264757.0
+STU0079,M,60.22,72.07,Science,59.88,Engineering,Yes,66.99,Marketing & Finance,73.33,Placed,268797.0
+STU0080,F,79.82,54.07,Science,65.15,Management,No,65.44,Marketing & HR,59.68,Not Placed,
+STU0081,F,70.09,69.25,Commerce,80.5,Science,No,53.51,Marketing & Finance,61.07,Not Placed,
+STU0082,M,83.71,72.88,Commerce,59.7,Science,Yes,65.02,Marketing & Finance,64.84,Placed,405552.0
+STU0083,F,79.51,60.1,Science,52.07,Management,No,47.29,Marketing & HR,54.06,Not Placed,
+STU0084,M,90.21,72.09,Commerce,54.11,Management,Yes,56.13,Marketing & HR,66.6,Placed,302974.0
+STU0085,M,79.31,54.0,Science,69.23,Commerce,No,70.95,Marketing & HR,71.77,Placed,242363.0
+STU0086,M,56.28,84.7,Science,69.25,Science,Yes,85.15,Marketing & Finance,67.05,Placed,325590.0
+STU0087,F,71.33,83.73,Science,68.06,Engineering,Yes,100.0,Marketing & Finance,53.88,Placed,264765.0
+STU0088,M,60.28,67.22,Arts,78.71,Management,Yes,60.37,Marketing & Finance,64.13,Not Placed,
+STU0089,M,66.82,74.0,Science,47.62,Commerce,Yes,86.66,Marketing & Finance,70.19,Not Placed,
+STU0090,M,87.11,43.49,Science,72.17,Engineering,Yes,71.17,Marketing & Finance,51.85,Not Placed,
+STU0091,M,78.38,57.28,Science,81.49,Engineering,Yes,66.03,Marketing & Finance,57.48,Not Placed,
+STU0092,F,65.01,66.77,Commerce,59.98,Science,Yes,73.62,Marketing & Finance,71.14,Placed,358814.0
+STU0093,M,61.86,58.21,Science,65.96,Science,Yes,68.8,Marketing & Finance,66.89,Not Placed,
+STU0094,M,72.33,77.86,Science,62.98,Commerce,No,69.44,Marketing & Finance,67.88,Placed,227182.0
+STU0095,M,59.83,91.97,Commerce,61.85,Commerce,No,62.69,Marketing & Finance,78.02,Placed,275424.0
+STU0096,F,65.29,57.06,Science,66.39,Engineering,No,49.82,Marketing & HR,68.28,Not Placed,
+STU0097,M,75.12,60.79,Science,80.42,Engineering,No,47.93,Marketing & HR,69.61,Placed,310915.0
+STU0098,M,83.55,72.59,Science,83.7,Management,Yes,76.49,Marketing & Finance,83.98,Placed,331065.0
+STU0099,M,78.09,87.72,Science,66.31,Management,Yes,64.4,Marketing & HR,63.5,Placed,296910.0
+STU0100,F,49.09,56.55,Science,84.24,Engineering,Yes,60.25,Marketing & HR,59.41,Placed,307415.0
+STU0101,F,75.04,72.74,Commerce,69.28,Management,No,68.11,Marketing & Finance,67.99,Placed,259462.0
+STU0102,F,72.72,90.03,Commerce,83.03,Engineering,No,78.33,Marketing & Finance,68.07,Not Placed,
+STU0103,M,76.14,51.83,Commerce,68.25,Management,No,70.34,Marketing & Finance,61.31,Not Placed,
+STU0104,F,88.16,55.91,Arts,70.05,Engineering,No,59.47,Marketing & Finance,57.77,Placed,232855.0
+STU0105,F,51.37,65.34,Science,71.92,Engineering,No,83.94,Marketing & HR,81.17,Placed,251274.0
+STU0106,F,66.09,64.27,Science,94.43,Engineering,Yes,88.53,Marketing & HR,67.29,Placed,395407.0
+STU0107,M,77.91,78.94,Arts,75.81,Engineering,No,74.43,Marketing & Finance,59.87,Placed,265838.0
+STU0108,M,56.18,72.66,Science,63.34,Commerce,No,80.66,Marketing & HR,71.41,Not Placed,
+STU0109,M,86.76,50.48,Commerce,76.75,Engineering,No,84.15,Marketing & Finance,64.24,Placed,240582.0
+STU0110,F,75.68,75.67,Commerce,66.11,Engineering,No,82.69,Marketing & HR,63.23,Not Placed,
+STU0111,M,80.47,63.65,Science,65.08,Management,No,75.98,Marketing & HR,68.94,Not Placed,
+STU0112,M,66.29,84.02,Science,76.27,Management,No,75.78,Marketing & Finance,55.96,Placed,248511.0
+STU0113,M,80.14,63.1,Science,69.25,Engineering,No,74.76,Marketing & Finance,67.47,Not Placed,
+STU0114,M,82.68,63.0,Science,71.23,Engineering,Yes,53.73,Marketing & HR,78.39,Placed,341802.0
+STU0115,M,74.33,75.95,Science,69.11,Engineering,No,77.11,Marketing & HR,68.26,Not Placed,
+STU0116,F,74.34,78.39,Science,71.69,Management,Yes,50.37,Marketing & Finance,62.37,Placed,321590.0
+STU0117,F,74.7,74.93,Commerce,72.4,Engineering,No,57.67,Marketing & Finance,61.45,Not Placed,
+STU0118,F,63.37,51.46,Commerce,53.5,Engineering,No,84.95,Marketing & Finance,62.13,Not Placed,
+STU0119,M,70.52,75.92,Commerce,74.33,Engineering,Yes,78.92,Marketing & Finance,63.22,Placed,331626.0
+STU0120,F,70.47,58.62,Science,61.14,Management,No,87.34,Marketing & HR,62.36,Not Placed,
+STU0121,F,75.83,72.59,Science,57.46,Engineering,Yes,64.47,Marketing & HR,71.41,Placed,273137.0
+STU0122,F,82.0,54.34,Science,68.53,Commerce,No,53.02,Marketing & HR,52.87,Not Placed,
+STU0123,M,61.41,74.91,Science,69.67,Engineering,No,64.87,Marketing & HR,71.03,Not Placed,
+STU0124,M,70.75,61.13,Arts,63.45,Management,No,69.33,Marketing & HR,62.34,Placed,283105.0
+STU0125,M,86.81,55.89,Science,75.65,Engineering,No,69.03,Marketing & Finance,67.64,Not Placed,
+STU0126,M,64.56,77.85,Science,58.26,Engineering,Yes,82.74,Marketing & Finance,57.11,Placed,264707.0
+STU0127,M,63.78,72.66,Commerce,65.74,Engineering,Yes,63.3,Marketing & Finance,74.3,Placed,279968.0
+STU0128,M,74.02,63.25,Science,64.32,Commerce,No,72.58,Marketing & Finance,73.72,Placed,303190.0
+STU0129,M,80.44,85.96,Science,68.63,Commerce,Yes,55.15,Marketing & HR,71.72,Placed,329927.0
+STU0130,F,72.11,65.15,Science,71.23,Engineering,No,73.85,Marketing & HR,54.4,Not Placed,
+STU0131,M,85.29,70.35,Commerce,60.94,Engineering,Yes,68.04,Marketing & HR,70.8,Placed,245278.0
+STU0132,F,80.57,72.96,Commerce,74.79,Commerce,No,58.25,Marketing & Finance,67.83,Placed,224025.0
+STU0133,F,80.42,63.18,Science,69.5,Management,No,64.93,Marketing & Finance,53.76,Placed,265660.0
+STU0134,M,77.54,75.18,Commerce,53.86,Engineering,No,65.61,Marketing & Finance,,Placed,324674.0
+STU0135,F,95.28,64.13,Commerce,53.33,Engineering,Yes,64.49,Marketing & Finance,67.55,Not Placed,
+STU0136,M,69.95,65.47,Commerce,68.9,Management,No,91.03,Marketing & Finance,68.89,Not Placed,
+STU0137,F,51.96,84.99,Science,67.23,Management,No,66.72,Marketing & Finance,66.24,Placed,180000.0
+STU0138,M,88.04,58.55,Science,68.17,Management,No,64.83,Marketing & Finance,67.04,Placed,272051.0
+STU0139,F,67.42,43.46,Commerce,68.78,Science,No,40.73,Marketing & HR,75.32,Not Placed,
+STU0140,M,73.08,87.72,Science,70.8,Engineering,No,56.38,Marketing & Finance,73.58,Placed,196169.0
+STU0141,M,85.1,98.04,Science,76.58,Engineering,Yes,64.58,Marketing & Finance,44.93,Placed,273438.0
+STU0142,M,55.98,65.54,Commerce,60.11,Engineering,No,59.08,Marketing & HR,62.78,Not Placed,
+STU0143,F,59.48,48.69,Science,59.62,Engineering,Yes,85.96,Marketing & Finance,63.85,Placed,279941.0
+STU0144,M,55.99,66.58,Commerce,60.25,Engineering,No,65.86,Marketing & HR,52.74,Not Placed,
+STU0145,M,64.06,66.85,Arts,71.31,Engineering,No,84.75,Marketing & HR,65.66,Placed,252394.0
+STU0146,M,76.4,67.91,Commerce,78.96,Engineering,No,68.8,Marketing & Finance,73.74,Placed,247003.0
+STU0147,M,77.24,57.75,Science,65.55,Management,No,68.48,Marketing & HR,57.39,Not Placed,
+STU0148,M,74.76,76.38,Commerce,48.99,Engineering,Yes,66.85,Marketing & HR,67.35,Not Placed,
+STU0149,M,57.87,75.77,Science,55.37,Engineering,No,68.05,Marketing & HR,58.59,Placed,249780.0
+STU0150,M,48.9,53.56,Commerce,62.34,Management,No,90.34,Marketing & HR,60.3,Not Placed,
+STU0151,F,72.54,77.69,Commerce,64.54,Management,No,37.85,Marketing & HR,75.34,Not Placed,
+STU0152,F,67.28,92.58,Commerce,65.73,Commerce,No,41.98,Marketing & HR,61.2,Placed,222961.0
+STU0153,M,76.59,71.89,Science,69.31,Commerce,Yes,60.94,Marketing & Finance,68.24,Placed,227991.0
+STU0154,M,79.02,66.29,Science,66.51,Management,No,68.19,Marketing & HR,51.9,Placed,294639.0
+STU0155,M,73.38,68.44,Science,77.39,Engineering,Yes,76.97,Marketing & HR,78.04,Placed,342167.0
+STU0156,F,79.6,76.77,Science,63.59,Engineering,No,74.15,Marketing & HR,69.22,Placed,297541.0
+STU0157,M,74.29,50.96,Science,62.1,Management,No,63.0,Marketing & HR,63.72,Not Placed,
+STU0158,F,77.3,71.81,Science,72.83,Engineering,Yes,81.25,Marketing & Finance,69.03,Placed,236776.0
+STU0159,F,64.95,65.7,Science,56.71,Engineering,No,81.39,Marketing & HR,55.13,Not Placed,
+STU0160,F,70.2,90.33,Commerce,72.12,Engineering,Yes,70.39,Marketing & HR,73.28,Not Placed,
+STU0161,M,73.97,68.08,Commerce,69.82,Engineering,No,80.51,Marketing & Finance,62.73,Placed,281519.0
+STU0162,F,80.21,88.35,Science,67.82,Engineering,No,71.54,Marketing & Finance,63.57,Not Placed,
+STU0163,M,68.06,57.86,,81.71,Engineering,Yes,60.7,Marketing & Finance,61.56,Not Placed,
+STU0164,M,77.21,76.46,Commerce,64.02,Commerce,No,77.07,Marketing & Finance,60.94,Not Placed,
+STU0165,M,69.34,73.51,Science,85.48,Science,No,69.44,Marketing & HR,69.86,Placed,307599.0
+STU0166,M,70.82,60.44,Science,67.2,Engineering,Yes,,Marketing & Finance,66.79,Not Placed,
+STU0167,F,80.3,71.95,Commerce,58.78,Science,No,87.15,Marketing & Finance,69.56,Placed,214715.0
+STU0168,F,52.07,83.34,Arts,69.56,Engineering,Yes,36.14,Marketing & HR,64.94,Placed,283280.0
+STU0169,M,59.04,66.44,Commerce,60.39,Science,No,49.57,Marketing & HR,68.59,Not Placed,
+STU0170,F,57.18,51.39,Commerce,62.99,Science,Yes,52.57,Marketing & HR,62.07,Not Placed,
+STU0171,M,48.66,69.81,Arts,72.18,Engineering,No,63.28,Marketing & HR,80.61,Placed,257206.0
+STU0172,M,65.22,60.07,Science,73.44,Management,No,64.69,Marketing & HR,54.02,Placed,347103.0
+STU0173,M,79.49,66.23,Commerce,64.02,Science,Yes,48.4,Marketing & HR,73.83,Not Placed,
+STU0174,F,69.15,69.1,Science,76.9,Commerce,No,55.19,Marketing & HR,74.58,Not Placed,
+STU0175,M,73.98,51.24,Arts,78.26,Science,No,56.81,Marketing & Finance,59.03,Placed,351601.0
+STU0176,M,82.89,52.23,Science,80.49,Management,No,99.95,Marketing & HR,80.6,Not Placed,
+STU0177,M,85.28,75.3,Science,73.24,Engineering,No,91.42,Marketing & Finance,71.97,Placed,201159.0
+STU0178,F,71.31,64.25,Commerce,79.91,Commerce,Yes,62.65,Marketing & Finance,71.8,Placed,416338.0
+STU0179,F,85.54,41.79,Science,53.95,Management,Yes,63.27,Marketing & Finance,65.2,Not Placed,
+STU0180,F,72.92,78.63,Commerce,66.46,Management,No,53.06,Marketing & HR,63.48,Not Placed,
+STU0181,F,63.63,73.0,Science,62.06,Engineering,No,43.19,Marketing & HR,63.53,Placed,203104.0
+STU0182,F,66.06,62.15,Arts,69.95,Management,No,66.48,Marketing & Finance,67.73,Placed,306001.0
+STU0183,M,57.19,55.51,Commerce,64.43,Engineering,No,55.03,Marketing & HR,74.81,Placed,295423.0
+STU0184,M,63.12,79.19,Science,67.67,Management,No,66.9,Marketing & Finance,66.27,Not Placed,
+STU0185,F,68.42,73.84,Commerce,84.06,Engineering,Yes,47.2,Marketing & HR,58.62,Placed,256088.0
+STU0186,F,80.04,96.21,Science,67.64,Management,Yes,58.09,Marketing & HR,70.77,Placed,313214.0
+STU0187,M,89.21,74.62,Science,72.31,Commerce,No,69.93,Marketing & HR,71.45,Not Placed,
+STU0188,M,58.18,74.26,Commerce,67.14,Engineering,No,72.76,Marketing & HR,69.58,Placed,257329.0
+STU0189,F,75.93,68.16,Commerce,69.61,Engineering,Yes,73.43,Marketing & Finance,70.22,Placed,324637.0
+STU0190,M,61.59,78.98,Science,69.05,Engineering,No,50.83,Marketing & Finance,63.1,Placed,264399.0
+STU0191,F,76.75,76.88,Science,72.59,Science,No,79.11,Marketing & HR,58.5,Not Placed,
+STU0192,M,70.69,83.77,Commerce,78.32,Management,No,57.6,Marketing & HR,58.92,Placed,319243.0
+STU0193,M,53.69,64.27,Science,82.18,Engineering,Yes,76.23,Marketing & Finance,53.55,Placed,315658.0
+STU0194,F,81.28,65.21,Science,71.48,Engineering,No,67.86,Marketing & Finance,66.66,Placed,256315.0
+STU0195,M,65.95,64.73,Science,73.72,Engineering,Yes,50.11,Marketing & Finance,64.42,Not Placed,
+STU0196,M,66.66,78.7,Science,59.79,Engineering,No,63.89,Marketing & Finance,61.92,Not Placed,
+STU0197,F,61.3,86.48,Commerce,68.3,Science,Yes,72.75,Marketing & Finance,44.31,Placed,347530.0
+STU0198,F,65.46,64.95,Science,76.52,Management,Yes,75.97,Marketing & Finance,56.27,Placed,333172.0
+STU0199,M,76.28,65.33,Science,75.93,Engineering,No,66.17,Marketing & HR,,Not Placed,
+STU0200,M,70.11,73.45,Arts,70.69,Commerce,No,87.91,Marketing & Finance,60.35,Placed,305112.0
+STU0201,F,75.29,67.3,Science,76.09,Engineering,No,,Marketing & Finance,67.52,Placed,244070.0
+STU0202,F,75.62,80.47,Commerce,72.93,Commerce,Yes,64.66,Marketing & Finance,55.27,Placed,251697.0
+STU0203,M,85.21,45.23,Science,78.6,Engineering,No,77.75,Marketing & Finance,75.07,Placed,249180.0
+STU0204,M,68.57,60.91,Commerce,71.31,Management,No,93.14,Marketing & HR,63.99,Placed,247155.0
+STU0205,M,57.23,61.39,Commerce,66.15,Science,No,93.49,Marketing & Finance,67.03,Placed,305984.0
+STU0206,M,82.67,44.48,Commerce,71.69,Engineering,Yes,52.04,Marketing & HR,81.28,Placed,335858.0
+STU0207,M,68.69,59.4,Science,45.56,Management,No,55.96,Marketing & HR,75.62,Not Placed,
+STU0208,F,83.15,59.93,Science,72.06,Science,No,87.3,Marketing & Finance,62.85,Placed,266158.0
+STU0209,M,75.83,67.79,Commerce,40.0,Engineering,No,54.24,Marketing & HR,60.85,Not Placed,
+STU0210,M,70.69,82.24,Science,55.21,Engineering,Yes,50.81,Marketing & HR,62.72,Placed,340945.0
+STU0211,F,75.49,67.3,Science,72.61,Management,Yes,61.68,Marketing & Finance,68.57,Not Placed,
+STU0212,F,91.51,58.66,Science,72.82,Engineering,No,73.46,Marketing & Finance,64.26,Placed,329176.0
+STU0213,M,92.77,69.37,Arts,59.7,Engineering,Yes,66.67,Marketing & HR,62.23,Placed,298684.0
+STU0214,F,72.69,81.54,Commerce,63.3,Engineering,No,59.54,Marketing & HR,75.27,Placed,215778.0
+STU0215,F,73.6,59.26,Commerce,79.96,Management,Yes,59.24,Marketing & Finance,64.2,Not Placed,
+STU0216,F,82.76,59.98,Commerce,65.13,Engineering,Yes,58.74,Marketing & Finance,81.1,Placed,359942.0
+STU0217,M,63.54,76.14,Science,86.94,Engineering,No,56.57,Marketing & Finance,65.64,Placed,269957.0
+STU0218,M,75.33,67.56,Science,68.98,Commerce,No,97.66,Marketing & HR,77.5,Placed,280706.0
+STU0219,F,71.74,77.12,Science,72.26,Management,No,71.87,Marketing & Finance,67.5,Placed,251093.0
+STU0220,M,75.14,69.85,Commerce,81.93,Commerce,No,79.53,Marketing & Finance,71.74,Placed,238485.0
+STU0221,M,63.67,77.72,Science,70.05,Engineering,No,61.64,Marketing & HR,59.93,Not Placed,
+STU0222,M,56.1,58.61,Commerce,60.98,Science,No,65.58,Marketing & HR,59.02,Not Placed,
+STU0223,F,51.27,69.87,Commerce,68.12,Management,No,58.72,Marketing & HR,68.22,Placed,190643.0
+STU0224,F,60.83,67.68,Science,68.72,Engineering,No,33.53,Marketing & Finance,71.92,Not Placed,
+STU0225,M,67.41,56.63,Science,58.08,Commerce,No,50.09,Marketing & Finance,65.28,Not Placed,
+STU0226,F,69.07,52.8,Science,66.95,Engineering,No,44.46,Marketing & HR,56.0,Not Placed,
+STU0227,M,91.37,77.54,Arts,63.06,Engineering,No,38.75,Marketing & HR,55.48,Not Placed,
+STU0228,M,83.06,66.14,Commerce,76.39,Engineering,Yes,52.46,Marketing & Finance,55.01,Placed,324837.0
+STU0229,F,62.38,58.75,Arts,69.28,Management,No,85.22,Marketing & HR,52.63,Placed,234448.0
+STU0230,M,75.48,68.94,Science,66.74,Engineering,No,67.42,Marketing & Finance,65.77,Not Placed,
+STU0231,M,67.93,82.41,Science,68.15,Engineering,No,84.78,Marketing & Finance,72.88,Not Placed,
+STU0232,M,69.16,44.91,Science,70.78,Engineering,No,73.34,Marketing & Finance,64.91,Placed,403384.0
+STU0233,F,73.85,53.54,Science,73.93,Engineering,Yes,78.17,Marketing & Finance,49.18,Placed,256840.0
+STU0234,F,78.19,59.85,Science,61.0,Engineering,No,56.29,Marketing & Finance,63.66,Placed,192648.0
+STU0235,F,68.61,86.07,Science,60.67,Management,Yes,74.81,Marketing & HR,63.86,Not Placed,
+STU0236,F,82.64,73.11,Arts,77.84,Engineering,No,77.47,Marketing & Finance,79.67,Placed,296874.0
+STU0237,M,60.58,78.44,Science,65.7,Engineering,No,60.5,Marketing & Finance,54.8,Not Placed,
+STU0238,F,72.06,57.46,Science,57.67,Management,No,75.27,Marketing & Finance,62.27,Not Placed,
+STU0239,M,97.98,57.69,Commerce,72.55,Engineering,No,75.36,Marketing & Finance,76.94,Not Placed,
+STU0240,M,74.23,74.93,Science,72.71,Management,No,60.86,Marketing & Finance,68.15,Placed,330645.0
+STU0241,F,86.33,70.64,Commerce,56.75,Engineering,No,53.4,Marketing & HR,68.94,Not Placed,
+STU0242,F,72.92,76.04,Commerce,70.84,Engineering,No,52.61,Marketing & Finance,65.8,Not Placed,
+STU0243,M,77.81,67.94,Commerce,74.88,Engineering,No,69.12,Marketing & HR,67.31,Placed,270403.0
+STU0244,M,71.43,73.06,Commerce,72.0,Engineering,No,72.25,Marketing & HR,70.44,Not Placed,
+STU0245,F,70.3,71.74,Science,74.06,Engineering,Yes,,Marketing & Finance,59.33,Placed,322370.0
+STU0246,F,64.21,78.56,Commerce,57.77,Commerce,No,68.35,Marketing & HR,71.15,Not Placed,
+STU0247,F,76.3,78.88,,71.65,Engineering,Yes,75.42,Marketing & HR,55.39,Placed,219464.0
+STU0248,M,63.48,52.18,Science,66.58,Management,No,76.04,Marketing & HR,67.3,Placed,232652.0
+STU0249,M,78.66,45.28,Science,65.14,Management,No,88.17,Marketing & HR,66.25,Placed,218990.0
+STU0250,M,82.85,81.02,Science,75.96,Engineering,No,84.6,Marketing & HR,60.69,Placed,190157.0
+STU0013,F,62.13,53.47,Science,85.39,Management,No,76.24,Marketing & Finance,67.11,Placed,272529.0
+STU0049,F,70.97,61.35,Commerce,67.79,Engineering,Yes,76.81,Marketing & Finance,70.77,Not Placed,
+STU0102,F,72.72,90.03,Commerce,83.03,Engineering,No,78.33,Marketing & Finance,68.07,Not Placed,
